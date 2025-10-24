@@ -1,0 +1,21 @@
+# Exclude node modules and local files
+node_modules
+npm-debug.log
+.env
+.git
+.github
+spec
+test
+coverage
+*.md
+*.log
+.DS_Store
+vimfiles
+yarn.lock
+package-lock.json
+.idea
+.vscode
+.history
+node_modules
+Dockerfile
+

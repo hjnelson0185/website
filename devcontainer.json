@@ -1,0 +1,25 @@
+{
+    "name": "getting-started-app (compose)",
+    "dockerComposeFile": ["../docker-compose.yml"],
+    "service": "getting-started-app",
+    "runServices": ["getting-started-app"],
+    "workspaceFolder": "/app",
+    "forwardPorts": [5000],
+    "portsAttributes": {
+        "5000": {
+            "label": "Getting Started App",
+            "onAutoForward": "openBrowser",
+            "visibility": "public"
+        }
+    },
+    "shutdownAction": "stopCompose",
+    "remoteUser": "node",
+    "postStartCommand": "echo 'Devcontainer started'",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-azuretools.vscode-docker"
+            ]
+        }
+    }
+}

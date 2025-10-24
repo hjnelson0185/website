@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  getting-started-app:
+    build: .
+    image: getting-started-app:latest
+    container_name: getting-started-app
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=5000
+    # Don't mount the whole repo by default in Codespaces; if you need live edits use a bind mount
+    # volumes:
+    #   - ./:/app:rw
